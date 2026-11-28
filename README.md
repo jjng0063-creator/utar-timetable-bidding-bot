@@ -1,12 +1,12 @@
 # 🎓 UTAR 自动选课助手 | UTAR Timetable Bidding Bot (`bid_timetable_bot_V2`)
 
+> *「受够了每次抢课手忙脚乱、争分夺秒了吗？是时候交给自动化——让 UTAR 自动选课助手替你轻松搞定！」*  
+> *"Have you had enough of rushing to bid your timetable and fighting against the clock? It's time to move over to automation with the UTAR Timetable Bidding Bot."*
+
 > **面向非 IT 用户的使用手册 / End-User Manuals (No `.md` knowledge needed)**
 > - 🌐 [**交互式双语网页手册 `Manuals/User Manual.html`**](Manuals/User%20Manual.html)（双击即可用浏览器打开，支持中文 / English / 双语切换）
 > - 📕 [**中文 PDF 手册 `Manuals/User Manual (中文).pdf`**](Manuals/User%20Manual%20(%E4%B8%AD%E6%96%87).pdf)
 > - 📘 [**English PDF Manual `Manuals/User Manual (English).pdf`**](Manuals/User%20Manual%20(English).pdf)
-
-全自动完成 UTAR `unitreg` 系统的选课流程 —— 直接导入在 **TTAP** 中规划导出的 `.txt` 时间表，自动识别验证码登录、热门课程优先抢课、自动备用计划、自动对账。  
-Automated course bidding assistant for UTAR `unitreg` — import `.txt` timetables exported from **TTAP**, solve login captchas via OCR, bid hot courses first, run backup plans, and reconcile final results.
 
 > 💡 **还没安装 TTAP？/ Need TTAP?** 可前往这里获取 TTAP 排课工具：https://get-ttap.surge.sh/  
 > Get the **TTAP** timetable planner app here: https://get-ttap.surge.sh/

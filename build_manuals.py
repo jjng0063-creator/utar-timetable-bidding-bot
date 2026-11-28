@@ -157,6 +157,17 @@ def render_manual_html() -> str:
       font-size: 15px;
     }
 
+    .hero .hero-quote {
+      margin-top: 8px;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.12);
+      border-left: 3px solid rgba(255, 255, 255, 0.75);
+      border-radius: 6px;
+      font-style: italic;
+      font-size: 15.5px;
+      line-height: 1.55;
+    }
+
     .pill-row {
       display: flex;
       flex-wrap: wrap;
@@ -373,8 +384,8 @@ def render_manual_html() -> str:
         <span class="lang-zh">🎓 UTAR 自动选课助手 — 使用与安装手册</span>
         <span class="lang-en">🎓 UTAR Timetable Bidding Bot — User &amp; Setup Manual</span>
       </h1>
-      <p class="lang-zh">零代码门槛，一键安装使用：自动识别验证码登录、热门课程优先抢课、自动备用计划、自动对账核对。</p>
-      <p class="lang-en block">Beginner-friendly, one-click setup: automatic captcha login, hot-course priority bidding, automatic backup plan, and final registration check.</p>
+      <p class="hero-quote lang-zh">「受够了每次抢课手忙脚乱、争分夺秒了吗？是时候交给自动化——让 UTAR 自动选课助手替你轻松搞定！」</p>
+      <p class="hero-quote lang-en block">"Have you had enough of rushing to bid your timetable and fighting against the clock? It's time to move over to automation with the UTAR Timetable Bidding Bot."</p>
       <div class="pill-row">
         <span class="pill">Windows &amp; macOS</span>
         <span class="pill">🔥 Hot-Course Priority / 热门课程优先</span>
