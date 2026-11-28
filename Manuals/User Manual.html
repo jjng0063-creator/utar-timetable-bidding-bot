@@ -412,34 +412,34 @@
 
       <div class="grid-2">
         <div class="subcard">
-          <h4>🪟 Windows 用户（<code>UTAR-Timetable-Bot-Windows.zip</code>）</h4>
+          <h4>🪟 Windows 用户（<code>Windows Install</code> 文件夹）</h4>
           <ol class="lang-zh">
             <li>先安装 <strong>Google Chrome</strong> 与 <strong>Python 3.12</strong>（安装 Python 时勾选 <code>Add Python to PATH</code>）。</li>
             <li>把压缩包<strong>全部解压</strong>到普通英文文件夹（例如 <code>D:\UTAR-Bot</code>，不要直接留在压缩包里运行）。</li>
-            <li>首次使用：双击 <strong><code>Install UTAR Bot.bat</code></strong>，等待出现 <code>[✓] 安装完成！</code>。</li>
-            <li>以后每次启动：直接双击 <strong><code>Run UTAR Bot.bat</code></strong>。</li>
+            <li>首次使用：打开 <strong><code>Windows Install</code></strong> 文件夹，双击 <strong><code>Install UTAR Bot.bat</code></strong>，等待出现 <code>[✓] 安装完成！</code>。</li>
+            <li>以后每次启动：打开 <strong><code>Windows Install</code></strong> 文件夹，双击 <strong><code>Run UTAR Bot.bat</code></strong>。</li>
           </ol>
           <ol class="lang-en">
             <li>Install <strong>Google Chrome</strong> and <strong>Python 3.12</strong> (check <code>Add Python to PATH</code> in the Python installer).</li>
             <li><strong>Extract all files</strong> from the ZIP into a simple folder (e.g., <code>D:\UTAR-Bot</code>). Do not run inside the ZIP viewer.</li>
-            <li>First-time setup: double-click <strong><code>Install UTAR Bot.bat</code></strong> and wait for <code>[✓] Setup complete!</code>.</li>
-            <li>To run the bot anytime: double-click <strong><code>Run UTAR Bot.bat</code></strong>.</li>
+            <li>First-time setup: open the <strong><code>Windows Install</code></strong> folder, double-click <strong><code>Install UTAR Bot.bat</code></strong>, and wait for <code>[✓] Setup complete!</code>.</li>
+            <li>To run the bot anytime: open <strong><code>Windows Install</code></strong> and double-click <strong><code>Run UTAR Bot.bat</code></strong>.</li>
           </ol>
         </div>
 
         <div class="subcard">
-          <h4>🍎 macOS 用户（<code>UTAR-Timetable-Bot-macOS.zip</code>）</h4>
+          <h4>🍎 macOS 用户（<code>Mac Install</code> 文件夹）</h4>
           <ol class="lang-zh">
             <li>确认已安装 <strong>Google Chrome</strong> 与 <strong>Python 3.12</strong>（官网下载或 <code>brew install python@3.12</code>）。</li>
             <li>双击解压压缩包，打开解压后的文件夹。</li>
-            <li>首次使用：<strong>右键点击 <code>Install UTAR Bot.command</code> → 选择“打开”</strong>（若弹出安全提示，见下方处理方法），等待出现 <code>[✓] 安装完成！</code>。</li>
-            <li>以后每次启动：直接双击 <strong><code>Run UTAR Bot.command</code></strong>。</li>
+            <li>首次使用：打开 <strong><code>Mac Install</code></strong> 文件夹，<strong>右键点击 <code>Install UTAR Bot.command</code> → 选择“打开”</strong>（若弹出安全提示，见下方处理方法），等待出现 <code>[✓] 安装完成！</code>。</li>
+            <li>以后每次启动：打开 <strong><code>Mac Install</code></strong> 文件夹，双击 <strong><code>Run UTAR Bot.command</code></strong>。</li>
           </ol>
           <ol class="lang-en">
             <li>Ensure <strong>Google Chrome</strong> and <strong>Python 3.12</strong> are installed (python.org installer or <code>brew install python@3.12</code>).</li>
             <li>Double-click the ZIP to extract it and open the folder.</li>
-            <li>First-time setup: <strong>Right-click <code>Install UTAR Bot.command</code> → Open</strong> (see Gatekeeper tip below if macOS warns) and wait for <code>[✓] Setup complete!</code>.</li>
-            <li>To run the bot anytime: double-click <strong><code>Run UTAR Bot.command</code></strong>.</li>
+            <li>First-time setup: open the <strong><code>Mac Install</code></strong> folder, <strong>Right-click <code>Install UTAR Bot.command</code> → Open</strong> (see Gatekeeper tip below if macOS warns), and wait for <code>[✓] Setup complete!</code>.</li>
+            <li>To run the bot anytime: open <strong><code>Mac Install</code></strong> and double-click <strong><code>Run UTAR Bot.command</code></strong>.</li>
           </ol>
         </div>
       </div>
@@ -448,14 +448,14 @@
         <div class="lang-zh">
           <strong>macOS 若提示“无法验证开发者 / 无法打开”怎么办？</strong><br />
           方法一：打开 <strong>系统设置 → 隐私与安全性</strong>，在页面下方点击 <strong>“仍要打开”</strong>。<br />
-          方法二：打开“终端（Terminal）”，输入 <code>cd </code> 后把文件夹拖进终端回车，再运行：<br />
-          <code>xattr -dr com.apple.quarantine . &amp;&amp; chmod +x *.command &amp;&amp; ./"Install UTAR Bot.command"</code>
+          方法二：打开“终端（Terminal）”，输入 <code>cd </code> 后把解压后的主文件夹拖进终端回车，再运行：<br />
+          <code>xattr -dr com.apple.quarantine . &amp;&amp; chmod +x "Mac Install"/*.command &amp;&amp; ./"Mac Install/Install UTAR Bot.command"</code>
         </div>
         <div class="lang-en block">
           <strong>macOS Gatekeeper "Unidentified Developer" Prompt?</strong><br />
           Option A: Open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.<br />
-          Option B: Open <strong>Terminal</strong>, <code>cd</code> into the extracted folder, and run:<br />
-          <code>xattr -dr com.apple.quarantine . &amp;&amp; chmod +x *.command &amp;&amp; ./"Install UTAR Bot.command"</code>
+          Option B: Open <strong>Terminal</strong>, <code>cd</code> into the extracted root folder, and run:<br />
+          <code>xattr -dr com.apple.quarantine . &amp;&amp; chmod +x "Mac Install"/*.command &amp;&amp; ./"Mac Install/Install UTAR Bot.command"</code>
         </div>
       </div>
     </section>

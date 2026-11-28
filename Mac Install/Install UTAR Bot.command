@@ -1,7 +1,12 @@
 #!/bin/bash
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-cd "$SCRIPT_DIR" || exit 1
+if [ -f "$SCRIPT_DIR/bid_timetable_bot_V2.py" ]; then
+  ROOT_DIR="$SCRIPT_DIR"
+else
+  ROOT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+fi
+cd "$ROOT_DIR" || exit 1
 
 echo "================================================================="
 echo "  UTAR 自动选课助手 - macOS 一键安装程序"

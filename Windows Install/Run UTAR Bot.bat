@@ -1,7 +1,13 @@
 @echo off
 chcp 65001 >nul
 set PYTHONUTF8=1
-cd /d "%~dp0"
+
+set "SCRIPT_DIR=%~dp0"
+if exist "%SCRIPT_DIR%bid_timetable_bot_V2.py" (
+    cd /d "%SCRIPT_DIR%"
+) else (
+    cd /d "%SCRIPT_DIR%.."
+)
 
 if not exist ".venv\Scripts\python.exe" (
     echo [!] 未检测到 .venv 虚拟环境，请先双击运行 "Install UTAR Bot.bat" 完成一键安装。

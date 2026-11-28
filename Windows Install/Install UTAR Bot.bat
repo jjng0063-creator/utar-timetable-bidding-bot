@@ -2,7 +2,13 @@
 setlocal
 chcp 65001 >nul
 set PYTHONUTF8=1
-cd /d "%~dp0"
+
+set "SCRIPT_DIR=%~dp0"
+if exist "%SCRIPT_DIR%bid_timetable_bot_V2.py" (
+    cd /d "%SCRIPT_DIR%"
+) else (
+    cd /d "%SCRIPT_DIR%.."
+)
 
 echo =================================================================
 echo   UTAR 自动选课助手 - Windows 一键安装程序

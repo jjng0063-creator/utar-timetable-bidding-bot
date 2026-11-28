@@ -9,9 +9,9 @@ COMMON_FILES = [
     "bid_timetable_bot_V2.py",
     "requirements.txt",
     "config.example.json",
-    "User Manual.html",
-    "User Manual (中文).pdf",
-    "User Manual (English).pdf",
+    "Manuals/User Manual.html",
+    "Manuals/User Manual (中文).pdf",
+    "Manuals/User Manual (English).pdf",
 ]
 
 PACKAGES = {
@@ -19,16 +19,16 @@ PACKAGES = {
         "archive_name": "UTAR-Timetable-Bot-Windows.zip",
         "root_dir": "UTAR-Timetable-Bot-Windows",
         "extra_files": [
-            "Install UTAR Bot.bat",
-            "Run UTAR Bot.bat",
+            "Windows Install/Install UTAR Bot.bat",
+            "Windows Install/Run UTAR Bot.bat",
         ],
     },
     "macOS": {
         "archive_name": "UTAR-Timetable-Bot-macOS.zip",
         "root_dir": "UTAR-Timetable-Bot-macOS",
         "extra_files": [
-            "Install UTAR Bot.command",
-            "Run UTAR Bot.command",
+            "Mac Install/Install UTAR Bot.command",
+            "Mac Install/Run UTAR Bot.command",
         ],
     },
 }

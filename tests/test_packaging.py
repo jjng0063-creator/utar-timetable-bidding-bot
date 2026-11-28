@@ -34,13 +34,14 @@ class TestPackaging(unittest.TestCase):
                     self.assertFalse(name.endswith(".md"))
                     self.assertFalse(name.endswith(".command"))
 
-                self.assertIn("UTAR-Timetable-Bot-Windows/User Manual.html", names)
-                self.assertIn("UTAR-Timetable-Bot-Windows/User Manual (中文).pdf", names)
-                self.assertIn("UTAR-Timetable-Bot-Windows/User Manual (English).pdf", names)
+                self.assertIn("UTAR-Timetable-Bot-Windows/Manuals/User Manual.html", names)
+                self.assertIn("UTAR-Timetable-Bot-Windows/Manuals/User Manual (中文).pdf", names)
+                self.assertIn("UTAR-Timetable-Bot-Windows/Manuals/User Manual (English).pdf", names)
 
-                for bat_name in ("Install UTAR Bot.bat", "Run UTAR Bot.bat"):
+                for bat_name in ("Windows Install/Install UTAR Bot.bat", "Windows Install/Run UTAR Bot.bat"):
                     data = zf.read(f"UTAR-Timetable-Bot-Windows/{bat_name}")
                     self.assertIn(b"\r\n", data)
+                    self.assertIn(b"bid_timetable_bot_V2.py", data)
 
     def test_macos_zip_contents_lf_and_executable_mode(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -59,29 +60,32 @@ class TestPackaging(unittest.TestCase):
                     self.assertFalse(name.endswith(".md"))
                     self.assertFalse(name.endswith(".bat"))
 
-                self.assertIn("UTAR-Timetable-Bot-macOS/User Manual.html", names)
-                self.assertIn("UTAR-Timetable-Bot-macOS/User Manual (中文).pdf", names)
-                self.assertIn("UTAR-Timetable-Bot-macOS/User Manual (English).pdf", names)
+                self.assertIn("UTAR-Timetable-Bot-macOS/Manuals/User Manual.html", names)
+                self.assertIn("UTAR-Timetable-Bot-macOS/Manuals/User Manual (中文).pdf", names)
+                self.assertIn("UTAR-Timetable-Bot-macOS/Manuals/User Manual (English).pdf", names)
 
-                for cmd_name in ("Install UTAR Bot.command", "Run UTAR Bot.command"):
+                for cmd_name in ("Mac Install/Install UTAR Bot.command", "Mac Install/Run UTAR Bot.command"):
                     arcname = f"UTAR-Timetable-Bot-macOS/{cmd_name}"
                     data = zf.read(arcname)
                     self.assertNotIn(b"\r\n", data)
+                    self.assertIn(b"ROOT_DIR", data)
                     info = zf.getinfo(arcname)
                     self.assertEqual(info.create_system, 3)
                     self.assertEqual((info.external_attr >> 16) & 0o777, 0o755)
 
     def test_dual_language_html_and_pdf_manuals(self):
-        base = pathlib.Path(pkg.BASE_DIR)
-        html = (base / "User Manual.html").read_text(encoding="utf-8")
+        manuals_dir = pathlib.Path(pkg.BASE_DIR) / "Manuals"
+        html = (manuals_dir / "User Manual.html").read_text(encoding="utf-8")
         self.assertIn("mode-zh", html)
         self.assertIn("mode-en", html)
         self.assertIn("TTAP", html)
+        self.assertIn("Windows Install", html)
+        self.assertIn("Mac Install", html)
         self.assertIn("优先级", html)
         self.assertIn("Priority", html)
 
         for pdf_name in ("User Manual (中文).pdf", "User Manual (English).pdf"):
-            pdf_bytes = (base / pdf_name).read_bytes()
+            pdf_bytes = (manuals_dir / pdf_name).read_bytes()
             self.assertTrue(pdf_bytes.startswith(b"%PDF-"), f"{pdf_name} missing %PDF- header")
             self.assertGreater(len(pdf_bytes), 10_000, f"{pdf_name} unexpectedly small")
 
