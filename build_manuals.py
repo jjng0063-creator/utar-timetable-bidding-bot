@@ -676,20 +676,34 @@ Interpersonal Communication
       </table>
     </section>
 
-    <!-- Section 5: Privacy & FAQ -->
+    <!-- Section 5: Risk Declaration, Privacy & FAQ -->
     <section class="card">
       <h2>
         <span class="step-num">5</span>
-        <span class="lang-zh">隐私安全与常见问题 FAQ</span>
-        <span class="lang-en">Privacy Notice &amp; FAQ</span>
+        <span class="lang-zh">风险声明、隐私安全与常见问题 FAQ</span>
+        <span class="lang-en">Risk Declaration, Privacy &amp; FAQ</span>
       </h2>
 
       <div class="callout callout-danger">
         <div class="lang-zh">
-          <strong>⚠️ 重要隐私提醒：</strong>你添加的学号、密码和时间表保存在程序同目录的 <code>config.json</code> 文件中（安装包里只有空白模板 <code>config.example.json</code>）。<strong>绝对不要把 <code>config.json</code> 发给别人或上传到网上！</strong>
+          <strong>⚠️ 风险声明与免责条款（使用前必读）</strong>
+          <ul>
+            <li><strong>使用风险自担</strong>：本工具按“现状”提供，仅作个人辅助与学习用途；抢课失败、落入备选组别、课表冲突或额外费用等一切后果均由使用者自行承担。</li>
+            <li><strong>校方政策与账号风险</strong>：自动化访问 <code>unitreg</code> 可能受校方 IT 或教务规定限制，异常/高频访问可能导致限流或账号受限，请谨慎使用。</li>
+            <li><strong>不保证抢课成功</strong>：网络延迟、服务器拥堵、页面改版或验证码识别误差均可能影响结果；<strong>完成后请务必在 Chrome 中人工核对最终课表与账单</strong>。</li>
+            <li><strong>本地凭证安全</strong>：学号与密码明文保存在本地 <code>config.json</code> 中（安装包仅含空白模板 <code>config.example.json</code>）。<strong>绝对不要把 <code>config.json</code> 发给别人或上传到网上！</strong></li>
+            <li><strong>非官方声明</strong>：本工具为独立开源项目，与 UTAR 及 TTAP 官方无任何隶属或授权关系。</li>
+          </ul>
         </div>
         <div class="lang-en block">
-          <strong>⚠️ Privacy Warning:</strong> Your student ID, password, and timetables are stored locally in <code>config.json</code> (the download ZIP only contains an empty <code>config.example.json</code> template). <strong>Never share your <code>config.json</code> file with anyone or upload it online.</strong>
+          <strong>⚠️ Risk Declaration &amp; Disclaimer (Read Before Use)</strong>
+          <ul>
+            <li><strong>Use at Your Own Risk</strong>: Provided "as is" for personal assistance and educational use. You assume full responsibility for all registration outcomes, including failed bids, fallback slot picks, clashes, or extra fees.</li>
+            <li><strong>University Policy &amp; Account Risk</strong>: Automated access to <code>unitreg</code> may be restricted by university IT/academic policies; excessive or abnormal requests may cause rate-limiting or account blocks. Use responsibly.</li>
+            <li><strong>No Guarantee</strong>: Network latency, server congestion, portal changes, or OCR errors can cause failures. <strong>Always verify your final registered subjects and billing manually in Chrome afterward.</strong></li>
+            <li><strong>Local Credential Security</strong>: Student IDs and passwords are stored in plaintext in your local <code>config.json</code> (release ZIPs only contain the empty <code>config.example.json</code>). <strong>Never share <code>config.json</code> or upload it online!</strong></li>
+            <li><strong>Unofficial Tool</strong>: Independent open-source project not affiliated with or endorsed by UTAR or TTAP.</li>
+          </ul>
         </div>
       </div>
 

@@ -80,6 +80,8 @@ class TestPackaging(unittest.TestCase):
         self.assertIn("mode-en", html)
         self.assertIn("TTAP", html)
         self.assertIn("https://get-ttap.surge.sh/", html)
+        self.assertIn("风险声明", html)
+        self.assertIn("Risk Declaration", html)
         self.assertIn("Windows Install", html)
         self.assertIn("Mac Install", html)
         self.assertIn("优先级", html)
