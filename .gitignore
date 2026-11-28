@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+config.json
+captcha.png
+__MACOSX/
+.DS_Store
+*.pkg
+dist/

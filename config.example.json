@@ -1,0 +1,8 @@
+{
+  "accounts": [],
+  "raw_timetable": "",
+  "raw_backup_timetable": "",
+  "auto_apply_backup": true,
+  "fallback_same_slot_only": true,
+  "course_priorities": {}
+}
