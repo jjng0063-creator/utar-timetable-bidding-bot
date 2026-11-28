@@ -79,6 +79,7 @@ class TestPackaging(unittest.TestCase):
         self.assertIn("mode-zh", html)
         self.assertIn("mode-en", html)
         self.assertIn("TTAP", html)
+        self.assertIn("https://get-ttap.surge.sh/", html)
         self.assertIn("Windows Install", html)
         self.assertIn("Mac Install", html)
         self.assertIn("优先级", html)

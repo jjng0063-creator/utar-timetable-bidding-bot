@@ -8,6 +8,9 @@
 全自动完成 UTAR `unitreg` 系统的选课流程 —— 直接导入在 **TTAP** 中规划导出的 `.txt` 时间表，自动识别验证码登录、热门课程优先抢课、自动备用计划、自动对账。  
 Automated course bidding assistant for UTAR `unitreg` — import `.txt` timetables exported from **TTAP**, solve login captchas via OCR, bid hot courses first, run backup plans, and reconcile final results.
 
+> 💡 **还没安装 TTAP？/ Need TTAP?** 可前往这里获取 TTAP 排课工具：https://get-ttap.surge.sh/  
+> Get the **TTAP** timetable planner app here: https://get-ttap.surge.sh/
+
 ---
 
 ## 📁 文件夹分类 / Folder Layout
